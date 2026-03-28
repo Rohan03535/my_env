@@ -1,0 +1,13 @@
+name: email_triage
+version: 1.0.0
+description: "An email triage system where the agent acts as an email assistant to categorize, route, draft replies, and archive emails."
+author: Rohan
+type: api
+license: mit
+tasks:
+  - easy
+  - medium
+  - hard
+validation:
+  docker: true
+  baseline: true
